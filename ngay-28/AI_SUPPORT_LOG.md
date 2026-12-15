@@ -1,7 +1,8 @@
-# Nhật ký hỗ trợ AI
+# AI Support Log · Ngày 28
 
-Ghi mỗi lần dùng AI: prompt nào, AI nói gì, bạn **Chấp nhận**, **Từ chối** hay **Một phần**, và vì sao. Mọi con số AI đưa ra, đối chiếu lại bằng công thức trong Sheet; phép tính nào lệch thì ghi vào đây. Không trừ điểm vì dùng AI nhiều, chỉ trừ khi khai thiếu hoặc chép nguyên văn AI mà không kiểm. Xem [ví dụ](../docs/08-tram-6-one-pager-va-nop.md#ai-log).
-
-| Prompt | AI nói | Quyết định | Vì sao |
+| Thời điểm | Nội dung hỏi / nhờ AI | Chấp nhận hay Từ chối | Lý do & Kiểm chứng lại |
 |---|---|---|---|
-| <!-- Điền --> | | | |
+| Trạm 1 | Chọn định vị Câu B (nhân sự ca tối) và Phương án A (không nhận ca chuyển người) | Chấp nhận | Đúng với thực tế túi tiền 18tr/tháng của trung tâm và giữ biên lãi gộp cao. |
+| Trạm 2 | Chọn mô hình Hybrid theo bậc khối lượng thay vì Pay-per-resolution thuần | Chấp nhận | Phù hợp thói quen mua phần mềm theo tháng tại VN, vẫn bám sát Value Metric. |
+| Trạm 3 | Gợi ý giá 12.000.000đ/tháng hoặc 13.500.000đ/tháng | Chấp nhận (chọn 13.500.000đ) | Đạt biên lãi gộp 71,4% (>60%), lớn hơn giá sàn (11,57tr) và rẻ hơn 25% so với 18tr. |
+| Trạm 3 | Đề xuất bỏ qua chi phí QA hoặc đặt Retry = 0% để giảm chi phí | Từ chối | Theo rubric, Retry (8%) và QA (5%) là bắt buộc để phản ánh đúng chi phí vận hành thực tế. |

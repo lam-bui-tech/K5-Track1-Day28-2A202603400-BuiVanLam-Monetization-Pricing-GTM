@@ -92,17 +92,17 @@ flowchart LR
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Bài đã chọn: <!-- Điền: "A · Trợ lý tư vấn buổi tối", "B · Harbor Docs" hoặc "C · tên sản phẩm của bạn" -->
-- Link Google Sheet (quyền xem): <!-- Điền: link ở chế độ ai có link cũng xem được; làm bằng Excel thì ghi "Không dùng Google Sheets" -->
+- Họ và tên: Bùi Văn Lâm
+- Mã học viên: 2A202603400
+- Lớp: K5_track1_H201
+- Bài đã chọn: A · Trợ lý tư vấn buổi tối
+- Link Google Sheet (quyền xem): Không dùng Google Sheets
 
 **Ba dòng trả lời nhà đầu tư** (viết ở Trạm 6, mỗi dòng một câu, có số):
 
-- Dòng 1 · Ai trả tiền, trả theo cái gì: <!-- Điền -->
-- Dòng 2 · Mỗi đơn vị có lãi không: <!-- Điền: con số chứng minh -->
-- Dòng 3 · Gặp khách ở đâu, vì sao họ tin: <!-- Điền -->
+- Dòng 1 · Ai trả tiền, trả theo cái gì: Giám đốc trung tâm tiếng Anh trả từ túi ngân sách nhân sự ca tối (18.000.000đ/tháng) theo gói Hybrid kèm hạn mức 2.100–2.500 cuộc hội thoại AI hoàn thành/tháng.
+- Dòng 2 · Mỗi đơn vị có lãi không: Có — giá bán 13.500.000đ/tháng (biên lãi gộp 71,4%), chi phí 1 tháng 3.857.088đ (1.837đ/job hoàn thành), cao hơn giá sàn 11.571.264đ/tháng.
+- Dòng 3 · Gặp khách ở đâu, vì sao họ tin: Tiếp cận qua đối tác EduManager (1.200 trung tâm, biên sau chia 30% vẫn đạt 59,2%), chứng minh bằng log eval 70% containment và cho chạy thử 14 ngày.
 
 | Phần | Ở đâu |
 |---|---|
